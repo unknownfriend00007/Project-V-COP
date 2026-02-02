@@ -1,0 +1,179 @@
+PROPRIETARY SOFTWARE LICENSE
+Project V-COP (also known as “Vector”)
+
+Copyright © 2026
+All Rights Reserved
+
+1. DEFINITIONS
+
+“Software” means the Project V-COP / Vector source code, binaries, documentation, designs, algorithms, models, and any associated materials.
+
+“Author” means the original creator and sole owner of the Software.
+
+“You” / “User” means any individual, organization, or entity accessing, viewing, or possessing the Software in any form.
+
+“Written Permission” means explicit, signed authorization granted directly by the Author.
+
+2. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+The Software is the exclusive property of the Author and is protected by copyright, trade secret, and other intellectual property laws.
+
+No ownership rights, licenses, or interests are transferred under this Agreement.
+
+All rights not expressly granted are strictly reserved.
+
+3. NO LICENSE GRANTED
+
+NO LICENSE IS GRANTED BY DEFAULT.
+
+You are NOT permitted to:
+
+use
+
+run
+
+copy
+
+modify
+
+merge
+
+publish
+
+distribute
+
+sublicense
+
+sell
+
+rent
+
+lease
+
+reverse engineer
+
+decompile
+
+disassemble
+
+analyze
+
+train models on
+
+benchmark
+
+expose via API
+
+use commercially or non-commercially
+
+WITHOUT PRIOR WRITTEN PERMISSION FROM THE AUTHOR.
+
+Any unauthorized action constitutes copyright infringement and misappropriation of trade secrets.
+
+4. RESTRICTIONS
+
+You may NOT, under any circumstances:
+
+claim ownership of the Software
+
+remove or alter copyright notices
+
+use the Software in any derivative work
+
+incorporate the Software into another product
+
+use the Software for research, academic, or personal purposes
+
+redistribute the Software in source or binary form
+
+5. CONFIDENTIALITY
+
+The Software is considered confidential and proprietary.
+
+Any access to the Software imposes a duty to:
+
+keep it strictly confidential
+
+prevent disclosure to third parties
+
+immediately notify the Author of any unauthorized access
+
+6. TERMINATION
+
+This Agreement is automatically terminated upon any violation.
+
+Upon termination, you must:
+
+immediately cease all use
+
+permanently delete all copies
+
+certify destruction upon request
+
+Termination does not limit the Author’s right to pursue legal remedies.
+
+7. ENFORCEMENT AND PENALTIES
+
+Unauthorized use may result in:
+
+civil liability
+
+injunctive relief
+
+statutory and actual damages
+
+recovery of legal fees and costs
+
+The Author reserves the right to pursue maximum remedies available under law.
+
+8. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:
+
+MERCHANTABILITY
+
+FITNESS FOR A PARTICULAR PURPOSE
+
+NON-INFRINGEMENT
+
+All risk arising from use or possession lies entirely with the User.
+
+9. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR:
+
+direct
+
+indirect
+
+incidental
+
+special
+
+consequential
+
+punitive damages
+
+INCLUDING BUT NOT LIMITED TO loss of data, profits, or business interruption.
+
+10. GOVERNING LAW AND JURISDICTION
+
+This Agreement shall be governed by and construed in accordance with the laws of the Author’s jurisdiction, without regard to conflict of law principles.
+
+Any dispute shall be subject to the exclusive jurisdiction of the courts chosen by the Author.
+
+11. NO WAIVER
+
+Failure to enforce any provision shall not constitute a waiver of future enforcement.
+
+12. ENTIRE AGREEMENT
+
+This License constitutes the entire agreement concerning the Software and supersedes all prior discussions or understandings.
+
+13. CONTACT FOR PERMISSION
+
+Any request for permission must be made in writing and explicitly approved by the Author.
+
+No implied or verbal permissions are valid.
+
+🔐 END OF LICENSE
